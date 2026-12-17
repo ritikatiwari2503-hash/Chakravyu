@@ -39,7 +39,7 @@
 |--------|----------------------|-----------------------|
 | **Utkarsh** | **Backend Data Engineering & Analytical Modules (Modules 1, 2 & 3)** | Infrastructure cleaning, exposure buffers & dependency graph datasets (`infra_cleaner.py`, `spatial_exposure.py`, `dependency_builder.py`); NOAA IBTrACS cyclone loader, Haversine kinematics & API (`cyclone_loader.py`, `cyclone_analytics.py`, `cyclone_api.py`); Rainfall cleaning, Z-score/IQR/`IsolationForest` analytics & API (`rainfall_cleaner.py`, `rainfall_analytics.py`, `rainfall_api.py`); Pytest suites (`19` passing checks) |
 | **Amulya** | **Infrastructure Dependency Graph & Cascade Simulation (Module 4)** | Synthetic graph benchmark, `NetworkX DiGraph` BFS cascade propagation (`cascade_engine.py`), scenario comparison & network visualizations (`cascade_api.py`), cascade Pytest suite |
-| **Ritika, Daksh & Sankit** | **Website, UI/UX, Frontend & Application Integration (Module 5)** | 6-page Streamlit architecture (`app.py`, `pages/`), reusable UI components & CSS design system (`src/ui/`), interactive Plotly/Folium dashboard wiring, defensive error handling, end-to-end `AppTest` integration & Streamlit Community Cloud deployment |
+| **Ritika, Daksh & Sankit** | **Website, UI/UX, Frontend & Application Integration (Module 5)** | 6 page Streamlit architecture (`app.py`, `pages/`), reusable UI components & CSS design system (`src/ui/`), interactive Plotly/Folium dashboard wiring, defensive error handling, end-to-end `AppTest` integration & Streamlit Community Cloud deployment and  Presentation|
 
 ---
 
